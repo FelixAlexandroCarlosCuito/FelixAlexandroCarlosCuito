@@ -1,4 +1,4 @@
-<img src="https://images3.alphacoders.com/114/thumb-1920-1140964.png">
+<img src="https://i.pinimg.com/1200x/f9/82/67/f982676d44da212bf5c665e804b92bbf.jpg">
 <b>Lenguajes</b>
 <p>
   <img src="https://img.shields.io/badge/Python-FCC624?style=for-the-badge&logo=python&logoColor=white&labelColor=3776BD" />
